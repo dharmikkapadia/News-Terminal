@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-30T17:01:29+05:30",
+  "captured_at": "2026-11-30T17:31:57+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 88.51,
+      "price": 88.73,
       "prev_close": 95.44,
-      "change_pct": -7.26,
+      "change_pct": -7.03,
       "currency": "USD",
       "as_of": "2026-11-30"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3691.0,
+      "price": 3681.5,
       "prev_close": 3639.6001,
-      "change_pct": 1.41,
+      "change_pct": 1.15,
       "currency": "USD",
       "as_of": "2026-11-30"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 44.255,
+      "price": 44.115,
       "prev_close": 43.167,
-      "change_pct": 2.52,
+      "change_pct": 2.2,
       "currency": "USD",
       "as_of": "2026-11-30"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.598,
+      "price": 5.581,
       "prev_close": 5.517,
-      "change_pct": 1.47,
+      "change_pct": 1.16,
       "currency": "USD",
       "as_of": "2026-11-30"
     },
@@ -124,9 +124,9 @@
       "cadence": "daily",
       "chart_url": "https://www.investing.com/commodities/london-coffee",
       "source": "investing.com · london-coffee",
-      "price": 2970.0,
+      "price": 2983.0,
       "prev_close": 2938.0,
-      "change_pct": 1.09,
+      "change_pct": 1.53,
       "currency": "USD",
       "as_of": "2026-11-30"
     },
