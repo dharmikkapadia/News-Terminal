@@ -16,8 +16,8 @@
     "as_of": "As at 1.00pm of November 30, 2026",
     "source": "FBIL",
     "inr_per_usd": 92.51,
-    "inr_per_gbp": 121.0452,
-    "inr_per_eur": 101.0626,
+    "inr_per_gbp": 121.0632,
+    "inr_per_eur": 101.0737,
     "inr_per_100_jpy": 57.97,
     "inr_per_aed": 25.2029,
     "inr_per_10000_idr": 50.3179,
@@ -33,7 +33,7 @@
       "inr_per_eur": {
         "label": "EUR/INR",
         "prev_close": 98.777,
-        "change_pct": 2.31,
+        "change_pct": 2.33,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-01",
         "source": "Yahoo Finance · EURINR=X"
@@ -41,13 +41,13 @@
       "inr_per_gbp": {
         "label": "GBP/INR",
         "prev_close": 121.8096,
-        "change_pct": -0.63,
+        "change_pct": -0.61,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-01",
         "source": "Yahoo Finance · GBPINR=X"
       }
     },
-    "fx_te_captured_at": "2026-12-01T16:03:11+05:30"
+    "fx_te_captured_at": "2026-12-01T16:06:18+05:30"
   },
   "lending_deposit_rates": {
     "base_rate": [
@@ -108,7 +108,7 @@
     "bonds": {
       "source": "investing.com",
       "board_url": "https://www.investing.com/rates-bonds/india-government-bonds",
-      "as_of": "2026-12-01T16:03:31+05:30",
+      "as_of": "2026-12-01T16:06:39+05:30",
       "benchmark_tenor": "10Y",
       "curve": [
         {
