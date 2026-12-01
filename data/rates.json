@@ -17,7 +17,7 @@
     "source": "FBIL",
     "inr_per_usd": 92.49,
     "inr_per_gbp": 120.38,
-    "inr_per_eur": 100.4492,
+    "inr_per_eur": 100.4501,
     "inr_per_100_jpy": 57.97,
     "inr_per_aed": 25.2029,
     "inr_per_10000_idr": 50.3179,
@@ -47,7 +47,7 @@
         "source": "Yahoo Finance · GBPINR=X"
       }
     },
-    "fx_te_captured_at": "2026-12-02T04:31:38+05:30"
+    "fx_te_captured_at": "2026-12-02T05:01:48+05:30"
   },
   "lending_deposit_rates": {
     "base_rate": [
@@ -108,7 +108,7 @@
     "bonds": {
       "source": "investing.com",
       "board_url": "https://www.investing.com/rates-bonds/india-government-bonds",
-      "as_of": "2026-12-02T04:31:59+05:30",
+      "as_of": "2026-12-02T05:02:09+05:30",
       "benchmark_tenor": "10Y",
       "curve": [
         {
