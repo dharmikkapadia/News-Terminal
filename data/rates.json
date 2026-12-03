@@ -15,39 +15,39 @@
   "exchange_rates": {
     "as_of": "As at 1.00pm of December 02, 2026",
     "source": "FBIL",
-    "inr_per_usd": 92.5252,
-    "inr_per_gbp": 120.4465,
-    "inr_per_eur": 100.366,
+    "inr_per_usd": 92.97,
+    "inr_per_gbp": 120.8867,
+    "inr_per_eur": 100.7356,
     "inr_per_100_jpy": 57.78,
     "inr_per_aed": 25.3016,
     "inr_per_10000_idr": 50.501,
     "fx_te": {
       "inr_per_usd": {
         "label": "USD/INR",
-        "prev_close": 92.2693,
-        "change_pct": 0.28,
+        "prev_close": 92.5252,
+        "change_pct": 0.48,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "source": "Yahoo Finance · USDINR=X"
       },
       "inr_per_eur": {
         "label": "EUR/INR",
-        "prev_close": 100.386,
-        "change_pct": -0.02,
+        "prev_close": 100.366,
+        "change_pct": 0.37,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "source": "Yahoo Finance · EURINR=X"
       },
       "inr_per_gbp": {
         "label": "GBP/INR",
-        "prev_close": 120.3481,
-        "change_pct": 0.08,
+        "prev_close": 120.4465,
+        "change_pct": 0.37,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "source": "Yahoo Finance · GBPINR=X"
       }
     },
-    "fx_te_captured_at": "2026-12-03T06:01:41+05:30"
+    "fx_te_captured_at": "2026-12-03T06:31:42+05:30"
   },
   "lending_deposit_rates": {
     "base_rate": [
@@ -108,7 +108,7 @@
     "bonds": {
       "source": "investing.com",
       "board_url": "https://www.investing.com/rates-bonds/india-government-bonds",
-      "as_of": "2026-12-03T06:02:01+05:30",
+      "as_of": "2026-12-03T06:32:03+05:30",
       "benchmark_tenor": "10Y",
       "curve": [
         {
