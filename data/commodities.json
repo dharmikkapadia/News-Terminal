@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-03T10:31:48+05:30",
+  "captured_at": "2026-12-03T11:01:33+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,11 +11,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 95.33,
-      "prev_close": 94.79,
-      "change_pct": 0.57,
+      "price": 92.2,
+      "prev_close": 95.33,
+      "change_pct": -3.28,
       "currency": "USD",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "key": "gold",
@@ -25,11 +25,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3679.5,
-      "prev_close": 3627.7,
-      "change_pct": 1.43,
+      "price": 3675.2,
+      "prev_close": 3679.5,
+      "change_pct": -0.12,
       "currency": "USD",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "key": "silver",
@@ -39,11 +39,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 44.237,
-      "prev_close": 42.798,
-      "change_pct": 3.36,
+      "price": 45.5,
+      "prev_close": 44.237,
+      "change_pct": 2.86,
       "currency": "USD",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "key": "copper",
@@ -53,11 +53,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.589,
-      "prev_close": 5.504,
-      "change_pct": 1.54,
+      "price": 5.671,
+      "prev_close": 5.589,
+      "change_pct": 1.47,
       "currency": "USD",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "key": "aluminium",
