@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T08:01:56+05:30",
+  "captured_at": "2026-12-04T08:32:18+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 89.92,
+      "price": 89.62,
       "prev_close": 92.94,
-      "change_pct": -3.25,
+      "change_pct": -3.57,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3748.7,
+      "price": 3730.8,
       "prev_close": 3770.8999,
-      "change_pct": -0.59,
+      "change_pct": -1.06,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 45.605,
+      "price": 44.97,
       "prev_close": 45.926,
-      "change_pct": -0.7,
+      "change_pct": -2.08,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.6605,
+      "price": 5.606,
       "prev_close": 5.618,
-      "change_pct": 0.76,
+      "change_pct": -0.21,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -67,9 +67,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/aluminum",
       "source": "Yahoo Finance · ALI=F",
-      "price": 2867.0,
+      "price": 2862.0,
       "prev_close": 2933.5,
-      "change_pct": -2.27,
+      "change_pct": -2.44,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
