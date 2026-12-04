@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T07:31:35+05:30",
+  "captured_at": "2026-12-04T08:01:56+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 90.24,
-      "prev_close": 95.33,
-      "change_pct": -5.34,
+      "price": 89.92,
+      "prev_close": 92.94,
+      "change_pct": -3.25,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3754.1001,
-      "prev_close": 3679.5,
-      "change_pct": 2.03,
+      "price": 3748.7,
+      "prev_close": 3770.8999,
+      "change_pct": -0.59,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 45.785,
-      "prev_close": 44.237,
-      "change_pct": 3.5,
+      "price": 45.605,
+      "prev_close": 45.926,
+      "change_pct": -0.7,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.678,
-      "prev_close": 5.589,
-      "change_pct": 1.59,
+      "price": 5.6605,
+      "prev_close": 5.618,
+      "change_pct": 0.76,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -67,9 +67,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/aluminum",
       "source": "Yahoo Finance · ALI=F",
-      "price": 2873.5,
-      "prev_close": 2871.25,
-      "change_pct": 0.08,
+      "price": 2867.0,
+      "prev_close": 2933.5,
+      "change_pct": -2.27,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -110,11 +110,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/iron-ore",
       "source": "Yahoo Finance · TIO=F",
-      "price": 91.95,
-      "prev_close": 91.28,
-      "change_pct": 0.73,
+      "price": 92.58,
+      "prev_close": 91.95,
+      "change_pct": 0.69,
       "currency": "USD",
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     {
       "key": "coffee",
