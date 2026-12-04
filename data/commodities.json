@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T06:31:56+05:30",
+  "captured_at": "2026-12-04T07:02:06+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 90.18,
+      "price": 90.36,
       "prev_close": 95.33,
-      "change_pct": -5.4,
+      "change_pct": -5.21,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3761.5,
+      "price": 3760.5,
       "prev_close": 3679.5,
-      "change_pct": 2.23,
+      "change_pct": 2.2,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 46.02,
+      "price": 45.94,
       "prev_close": 44.237,
-      "change_pct": 4.03,
+      "change_pct": 3.85,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.6825,
+      "price": 5.6815,
       "prev_close": 5.589,
-      "change_pct": 1.67,
+      "change_pct": 1.66,
       "currency": "USD",
       "as_of": "2026-12-04"
     },
@@ -67,11 +67,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/aluminum",
       "source": "Yahoo Finance · ALI=F",
-      "price": 2871.5,
+      "price": 2873.5,
       "prev_close": 2871.25,
-      "change_pct": 0.01,
+      "change_pct": 0.08,
       "currency": "USD",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     {
       "key": "zinc",
