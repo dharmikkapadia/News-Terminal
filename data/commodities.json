@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-07T23:31:47+05:30",
+  "captured_at": "2026-12-08T00:01:38+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 90.45,
+      "price": 90.77,
       "prev_close": 91.63,
-      "change_pct": -1.29,
+      "change_pct": -0.94,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3778.3999,
+      "price": 3783.2,
       "prev_close": 3783.3,
-      "change_pct": -0.13,
+      "change_pct": -0.0,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 44.915,
+      "price": 44.955,
       "prev_close": 45.683,
-      "change_pct": -1.68,
+      "change_pct": -1.59,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.556,
+      "price": 5.5555,
       "prev_close": 5.578,
-      "change_pct": -0.39,
+      "change_pct": -0.4,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -67,9 +67,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/aluminum",
       "source": "Yahoo Finance · ALI=F",
-      "price": 2776.25,
+      "price": 2778.0,
       "prev_close": 2929.25,
-      "change_pct": -5.22,
+      "change_pct": -5.16,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -128,7 +128,7 @@
       "prev_close": 2900.0,
       "change_pct": -4.14,
       "currency": "USD",
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-08"
     },
     {
       "key": "freight",
