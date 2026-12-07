@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-07T18:31:49+05:30",
+  "captured_at": "2026-12-07T19:02:16+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 91.91,
+      "price": 92.06,
       "prev_close": 91.63,
-      "change_pct": 0.31,
+      "change_pct": 0.47,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3782.3,
+      "price": 3786.3999,
       "prev_close": 3783.3,
-      "change_pct": -0.03,
+      "change_pct": 0.08,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 45.19,
+      "price": 45.355,
       "prev_close": 45.683,
-      "change_pct": -1.08,
+      "change_pct": -0.72,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.566,
+      "price": 5.572,
       "prev_close": 5.578,
-      "change_pct": -0.22,
+      "change_pct": -0.11,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
@@ -124,9 +124,9 @@
       "cadence": "daily",
       "chart_url": "https://www.investing.com/commodities/london-coffee",
       "source": "investing.com · london-coffee",
-      "price": 2839.0,
+      "price": 2838.0,
       "prev_close": 2900.0,
-      "change_pct": -2.1,
+      "change_pct": -2.14,
       "currency": "USD",
       "as_of": "2026-12-07"
     },
