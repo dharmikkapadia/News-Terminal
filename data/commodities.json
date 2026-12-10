@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-11T04:31:30+05:30",
+  "captured_at": "2026-12-11T05:01:48+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 89.59,
+      "price": 89.53,
       "prev_close": 89.7,
-      "change_pct": -0.12,
+      "change_pct": -0.19,
       "currency": "USD",
       "as_of": "2026-12-10"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3705.3999,
+      "price": 3703.1001,
       "prev_close": 3801.8,
-      "change_pct": -2.54,
+      "change_pct": -2.6,
       "currency": "USD",
       "as_of": "2026-12-10"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 43.215,
+      "price": 43.175,
       "prev_close": 45.467,
-      "change_pct": -4.95,
+      "change_pct": -5.04,
       "currency": "USD",
       "as_of": "2026-12-10"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.5045,
+      "price": 5.5065,
       "prev_close": 5.5785,
-      "change_pct": -1.33,
+      "change_pct": -1.29,
       "currency": "USD",
       "as_of": "2026-12-10"
     },
