@@ -15,9 +15,9 @@
   "exchange_rates": {
     "as_of": "As at 1.00pm of December 10, 2026",
     "source": "FBIL",
-    "inr_per_usd": 92.6575,
-    "inr_per_gbp": 119.5838,
-    "inr_per_eur": 99.8385,
+    "inr_per_usd": 92.645,
+    "inr_per_gbp": 119.5862,
+    "inr_per_eur": 99.825,
     "inr_per_100_jpy": 57.62,
     "inr_per_aed": 25.2427,
     "inr_per_10000_idr": 50.4157,
@@ -25,7 +25,7 @@
       "inr_per_usd": {
         "label": "USD/INR",
         "prev_close": 92.4976,
-        "change_pct": 0.17,
+        "change_pct": 0.16,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-11",
         "source": "Yahoo Finance · USDINR=X"
@@ -33,7 +33,7 @@
       "inr_per_eur": {
         "label": "EUR/INR",
         "prev_close": 100.659,
-        "change_pct": -0.82,
+        "change_pct": -0.83,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-11",
         "source": "Yahoo Finance · EURINR=X"
@@ -47,7 +47,7 @@
         "source": "Yahoo Finance · GBPINR=X"
       }
     },
-    "fx_te_captured_at": "2026-12-11T10:31:42+05:30"
+    "fx_te_captured_at": "2026-12-11T11:01:24+05:30"
   },
   "lending_deposit_rates": {
     "base_rate": [
@@ -108,7 +108,7 @@
     "bonds": {
       "source": "investing.com",
       "board_url": "https://www.investing.com/rates-bonds/india-government-bonds",
-      "as_of": "2026-12-11T10:31:55+05:30",
+      "as_of": "2026-12-11T11:01:37+05:30",
       "benchmark_tenor": "10Y",
       "curve": [
         {
@@ -132,27 +132,27 @@
         {
           "tenor": "1Y",
           "label": "India 1Y",
-          "yield": 6.798,
+          "yield": 6.833,
           "prev_close": 6.798,
-          "change_pct": 0.0,
+          "change_pct": 0.51,
           "years": 1.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-1-year-bond-yield"
         },
         {
           "tenor": "2Y",
           "label": "India 2Y",
-          "yield": 6.871,
+          "yield": 6.847,
           "prev_close": 6.841,
-          "change_pct": -0.0,
+          "change_pct": 0.09,
           "years": 2.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-2-year-bond-yield"
         },
         {
           "tenor": "3Y",
           "label": "India 3Y",
-          "yield": 6.896,
+          "yield": 6.84,
           "prev_close": 6.895,
-          "change_pct": 0.01,
+          "change_pct": -0.8,
           "years": 3.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-3-year-bond-yield"
         },
@@ -168,36 +168,36 @@
         {
           "tenor": "5Y",
           "label": "India 5Y",
-          "yield": 7.075,
+          "yield": 7.072,
           "prev_close": 7.103,
-          "change_pct": -0.39,
+          "change_pct": -0.44,
           "years": 5.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-5-year-bond-yield"
         },
         {
           "tenor": "6Y",
           "label": "India 6Y",
-          "yield": 7.218,
+          "yield": 7.215,
           "prev_close": 7.221,
-          "change_pct": -0.04,
+          "change_pct": -0.08,
           "years": 6.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-6-year-bond-yield"
         },
         {
           "tenor": "7Y",
           "label": "India 7Y",
-          "yield": 7.195,
+          "yield": 7.182,
           "prev_close": 7.207,
-          "change_pct": -0.17,
+          "change_pct": -0.35,
           "years": 7.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-7-year-bond-yield"
         },
         {
           "tenor": "8Y",
           "label": "India 8Y",
-          "yield": 7.23,
+          "yield": 7.226,
           "prev_close": 7.233,
-          "change_pct": -0.04,
+          "change_pct": -0.1,
           "years": 8.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-8-year-bond-yield"
         },
@@ -213,18 +213,18 @@
         {
           "tenor": "10Y",
           "label": "India 10Y",
-          "yield": 7.239,
+          "yield": 7.235,
           "prev_close": 7.252,
-          "change_pct": -0.18,
+          "change_pct": -0.23,
           "years": 10.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-10-year-bond-yield"
         },
         {
           "tenor": "11Y",
           "label": "India 11Y",
-          "yield": 7.282,
+          "yield": 7.277,
           "prev_close": 7.295,
-          "change_pct": -0.18,
+          "change_pct": -0.25,
           "years": 11.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-11-year-bond-yield"
         },
@@ -249,18 +249,18 @@
         {
           "tenor": "14Y",
           "label": "India 14Y",
-          "yield": 7.265,
+          "yield": 7.258,
           "prev_close": 7.272,
-          "change_pct": -0.1,
+          "change_pct": -0.19,
           "years": 14.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-14-year-bond-yield"
         },
         {
           "tenor": "15Y",
           "label": "India 15Y",
-          "yield": 7.385,
+          "yield": 7.372,
           "prev_close": 7.406,
-          "change_pct": -0.28,
+          "change_pct": -0.46,
           "years": 15.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-15-year-bond-yield"
         },
@@ -285,18 +285,18 @@
         {
           "tenor": "30Y",
           "label": "India 30Y",
-          "yield": 7.668,
+          "yield": 7.634,
           "prev_close": 7.676,
-          "change_pct": -0.1,
+          "change_pct": -0.55,
           "years": 30.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-30-year-bond-yield"
         },
         {
           "tenor": "40Y",
           "label": "India 40Y",
-          "yield": 7.747,
+          "yield": 7.718,
           "prev_close": 7.747,
-          "change_pct": 0.0,
+          "change_pct": -0.37,
           "years": 40.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-40-year-bond-yield"
         }
