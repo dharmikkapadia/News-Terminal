@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-14T11:31:54+05:30",
+  "captured_at": "2026-12-14T11:46:42+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 83.79,
+      "price": 83.74,
       "prev_close": 84.77,
-      "change_pct": -1.16,
+      "change_pct": -1.22,
       "currency": "USD",
       "as_of": "2026-12-14"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3727.8,
+      "price": 3733.5,
       "prev_close": 3743.7,
-      "change_pct": -0.42,
+      "change_pct": -0.27,
       "currency": "USD",
       "as_of": "2026-12-14"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 43.38,
+      "price": 43.45,
       "prev_close": 43.292,
-      "change_pct": 0.2,
+      "change_pct": 0.36,
       "currency": "USD",
       "as_of": "2026-12-14"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.4135,
+      "price": 5.4045,
       "prev_close": 5.389,
-      "change_pct": 0.45,
+      "change_pct": 0.29,
       "currency": "USD",
       "as_of": "2026-12-14"
     },
@@ -96,11 +96,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/steel",
       "source": "Yahoo Finance · HRC=F",
-      "price": 1418.0,
+      "price": 1451.0,
       "prev_close": 1418.0,
-      "change_pct": 0.0,
+      "change_pct": 2.33,
       "currency": "USD",
-      "as_of": "2026-12-11"
+      "as_of": "2026-12-14"
     },
     {
       "key": "iron",
