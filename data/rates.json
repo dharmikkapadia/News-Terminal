@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-14T09:30:09+05:30",
+  "captured_at": "2026-12-14T10:55:36+05:30",
   "source": "https://www.rbi.org.in/",
   "policy_rates": {
     "repo_rate": 6.0,
@@ -15,9 +15,9 @@
   "exchange_rates": {
     "as_of": "As at 1.00pm of December 11, 2026",
     "source": "FBIL",
-    "inr_per_usd": 92.4,
-    "inr_per_gbp": 119.3845,
-    "inr_per_eur": 99.6642,
+    "inr_per_usd": 92.32,
+    "inr_per_gbp": 119.2959,
+    "inr_per_eur": 99.5856,
     "inr_per_100_jpy": 57.38,
     "inr_per_aed": 25.2392,
     "inr_per_10000_idr": 50.2965,
@@ -25,7 +25,7 @@
       "inr_per_usd": {
         "label": "USD/INR",
         "prev_close": 92.746,
-        "change_pct": -0.37,
+        "change_pct": -0.46,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-14",
         "source": "Yahoo Finance · USDINR=X"
@@ -33,7 +33,7 @@
       "inr_per_eur": {
         "label": "EUR/INR",
         "prev_close": 99.7,
-        "change_pct": -0.04,
+        "change_pct": -0.11,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-14",
         "source": "Yahoo Finance · EURINR=X"
@@ -41,13 +41,13 @@
       "inr_per_gbp": {
         "label": "GBP/INR",
         "prev_close": 119.7194,
-        "change_pct": -0.28,
+        "change_pct": -0.35,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-14",
         "source": "Yahoo Finance · GBPINR=X"
       }
     },
-    "fx_te_captured_at": "2026-12-14T10:31:48+05:30"
+    "fx_te_captured_at": "2026-12-14T10:55:37+05:30"
   },
   "lending_deposit_rates": {
     "base_rate": [
@@ -70,7 +70,7 @@
         4.8,
         5.95
       ],
-      "as_on": "as on  December 11, 2026"
+      "as_on": "as on December 11, 2026"
     },
     "gsec_yields": [
       {
@@ -99,11 +99,11 @@
       "182_day": 6.6486,
       "364_day": 6.7478
     },
-    "gsec_tbill_as_on": "as on  December 10, 2026",
+    "gsec_tbill_as_on": "as on December 10, 2026",
     "capital_market": {
       "sensex": 84605.19,
       "nifty_50": 25921.8,
-      "as_on": "as on  December 11, 2026"
+      "as_on": "as on December 11, 2026"
     },
     "bonds": {
       "source": "investing.com",
