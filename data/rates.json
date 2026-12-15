@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-15T10:55:30+05:30",
+  "captured_at": "2026-12-15T15:50:49+05:30",
   "source": "https://www.rbi.org.in/",
   "policy_rates": {
     "repo_rate": 6.0,
@@ -13,14 +13,14 @@
     "slr": 18.0
   },
   "exchange_rates": {
-    "as_of": "As at 1.00pm of December 14, 2026",
+    "as_of": "As at 1.00pm of December 15, 2026",
     "source": "FBIL",
     "inr_per_usd": 91.985,
     "inr_per_gbp": 118.1336,
     "inr_per_eur": 98.8157,
-    "inr_per_100_jpy": 57.01,
-    "inr_per_aed": 25.0818,
-    "inr_per_10000_idr": 50.0072,
+    "inr_per_100_jpy": 56.95,
+    "inr_per_aed": 25.1057,
+    "inr_per_10000_idr": 50.0326,
     "fx_te": {
       "inr_per_usd": {
         "label": "USD/INR",
@@ -75,23 +75,23 @@
     "gsec_yields": [
       {
         "security": "6.20% GS 2029",
-        "yield": 6.8809
+        "yield": 6.7194
       },
       {
         "security": "6.53% GS 2031",
-        "yield": 7.081
+        "yield": 7.077
       },
       {
         "security": "6.94% GS 2036",
-        "yield": 7.2234
+        "yield": 7.2102
       },
       {
         "security": "7.06% GS 2041",
-        "yield": 7.3675
+        "yield": 7.3677
       },
       {
         "security": "7.63% GS 2056",
-        "yield": 7.6428
+        "yield": 7.6472
       }
     ],
     "tbill_yields": {
@@ -99,7 +99,7 @@
       "182_day": 6.6486,
       "364_day": 6.7478
     },
-    "gsec_tbill_as_on": "as on  December 11, 2026",
+    "gsec_tbill_as_on": "as on  December 14, 2026",
     "capital_market": {
       "sensex": 84602.55,
       "nifty_50": 25931.5,
