@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T22:31:53+05:30",
+  "captured_at": "2026-12-16T23:01:37+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 84.15,
+      "price": 84.46,
       "prev_close": 83.17,
-      "change_pct": 1.18,
+      "change_pct": 1.55,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3642.8999,
+      "price": 3644.3999,
       "prev_close": 3738.1001,
-      "change_pct": -2.55,
+      "change_pct": -2.51,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 41.845,
+      "price": 41.89,
       "prev_close": 42.938,
-      "change_pct": -2.55,
+      "change_pct": -2.44,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.302,
+      "price": 5.289,
       "prev_close": 5.2435,
-      "change_pct": 1.12,
+      "change_pct": 0.87,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
@@ -96,9 +96,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/steel",
       "source": "Yahoo Finance · HRC=F",
-      "price": 1455.0,
+      "price": 1452.0,
       "prev_close": 1419.0,
-      "change_pct": 2.54,
+      "change_pct": 2.33,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
@@ -124,9 +124,9 @@
       "cadence": "daily",
       "chart_url": "https://www.investing.com/commodities/london-coffee",
       "source": "investing.com · london-coffee",
-      "price": 2656.0,
+      "price": 2692.0,
       "prev_close": 2634.0,
-      "change_pct": 0.84,
+      "change_pct": 2.2,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
