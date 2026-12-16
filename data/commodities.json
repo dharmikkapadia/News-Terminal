@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T13:31:41+05:30",
+  "captured_at": "2026-12-16T14:01:32+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3697.5,
+      "price": 3689.7,
       "prev_close": 3738.1001,
-      "change_pct": -1.09,
+      "change_pct": -1.29,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 42.57,
+      "price": 42.275,
       "prev_close": 42.938,
-      "change_pct": -0.86,
+      "change_pct": -1.54,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.3445,
+      "price": 5.319,
       "prev_close": 5.2435,
-      "change_pct": 1.93,
+      "change_pct": 1.44,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
@@ -67,9 +67,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/aluminum",
       "source": "Yahoo Finance · ALI=F",
-      "price": 2753.5,
+      "price": 2750.0,
       "prev_close": 2908.0,
-      "change_pct": -5.31,
+      "change_pct": -5.43,
       "currency": "USD",
       "as_of": "2026-12-16"
     },
