@@ -15,9 +15,9 @@
   "exchange_rates": {
     "as_of": "As at 1.00pm of December 16, 2026",
     "source": "FBIL",
-    "inr_per_usd": 92.387,
-    "inr_per_gbp": 117.9546,
-    "inr_per_eur": 98.6528,
+    "inr_per_usd": 92.265,
+    "inr_per_gbp": 117.8132,
+    "inr_per_eur": 98.5206,
     "inr_per_100_jpy": 56.78,
     "inr_per_aed": 25.0442,
     "inr_per_10000_idr": 49.9472,
@@ -25,7 +25,7 @@
       "inr_per_usd": {
         "label": "USD/INR",
         "prev_close": 92.01,
-        "change_pct": 0.41,
+        "change_pct": 0.28,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-17",
         "source": "Yahoo Finance · USDINR=X"
@@ -33,7 +33,7 @@
       "inr_per_eur": {
         "label": "EUR/INR",
         "prev_close": 98.917,
-        "change_pct": -0.27,
+        "change_pct": -0.4,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-17",
         "source": "Yahoo Finance · EURINR=X"
@@ -41,13 +41,13 @@
       "inr_per_gbp": {
         "label": "GBP/INR",
         "prev_close": 118.1623,
-        "change_pct": -0.18,
+        "change_pct": -0.3,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-17",
         "source": "Yahoo Finance · GBPINR=X"
       }
     },
-    "fx_te_captured_at": "2026-12-17T10:01:36+05:30"
+    "fx_te_captured_at": "2026-12-17T10:31:38+05:30"
   },
   "lending_deposit_rates": {
     "base_rate": [
@@ -108,24 +108,24 @@
     "bonds": {
       "source": "investing.com",
       "board_url": "https://www.investing.com/rates-bonds/india-government-bonds",
-      "as_of": "2026-12-17T10:01:58+05:30",
+      "as_of": "2026-12-17T10:32:00+05:30",
       "benchmark_tenor": "10Y",
       "curve": [
         {
           "tenor": "3M",
           "label": "India 3M",
-          "yield": 6.12,
+          "yield": 6.1,
           "prev_close": 6.09,
-          "change_pct": 0.0,
+          "change_pct": 0.16,
           "years": 0.25,
           "chart_url": "https://www.investing.com/rates-bonds/india-3-month-bond-yield"
         },
         {
           "tenor": "6M",
           "label": "India 6M",
-          "yield": 6.612,
+          "yield": 6.622,
           "prev_close": 6.61,
-          "change_pct": 0.03,
+          "change_pct": 0.18,
           "years": 0.5,
           "chart_url": "https://www.investing.com/rates-bonds/india-6-month-bond-yield"
         },
@@ -159,18 +159,18 @@
         {
           "tenor": "4Y",
           "label": "India 4Y",
-          "yield": 7.046,
+          "yield": 7.027,
           "prev_close": 7.039,
-          "change_pct": 0.1,
+          "change_pct": -0.17,
           "years": 4.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-4-year-bond-yield"
         },
         {
           "tenor": "5Y",
           "label": "India 5Y",
-          "yield": 7.092,
+          "yield": 7.085,
           "prev_close": 7.068,
-          "change_pct": 0.34,
+          "change_pct": 0.24,
           "years": 5.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-5-year-bond-yield"
         },
@@ -213,18 +213,18 @@
         {
           "tenor": "10Y",
           "label": "India 10Y",
-          "yield": 7.216,
+          "yield": 7.217,
           "prev_close": 7.209,
-          "change_pct": 0.1,
+          "change_pct": 0.11,
           "years": 10.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-10-year-bond-yield"
         },
         {
           "tenor": "11Y",
           "label": "India 11Y",
-          "yield": 7.254,
+          "yield": 7.255,
           "prev_close": 7.223,
-          "change_pct": 0.43,
+          "change_pct": 0.44,
           "years": 11.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-11-year-bond-yield"
         },
@@ -258,9 +258,9 @@
         {
           "tenor": "15Y",
           "label": "India 15Y",
-          "yield": 7.379,
+          "yield": 7.38,
           "prev_close": 7.367,
-          "change_pct": 0.16,
+          "change_pct": 0.18,
           "years": 15.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-15-year-bond-yield"
         },
@@ -285,18 +285,18 @@
         {
           "tenor": "30Y",
           "label": "India 30Y",
-          "yield": 7.678,
+          "yield": 7.653,
           "prev_close": 7.632,
-          "change_pct": 0.6,
+          "change_pct": 0.28,
           "years": 30.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-30-year-bond-yield"
         },
         {
           "tenor": "40Y",
           "label": "India 40Y",
-          "yield": 7.739,
+          "yield": 7.738,
           "prev_close": 7.707,
-          "change_pct": 0.42,
+          "change_pct": 0.4,
           "years": 40.0,
           "chart_url": "https://www.investing.com/rates-bonds/india-40-year-bond-yield"
         }
