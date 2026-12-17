@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T11:31:25+05:30",
+  "captured_at": "2026-12-17T12:01:35+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3695.2,
+      "price": 3700.2,
       "prev_close": 3638.8,
-      "change_pct": 1.55,
+      "change_pct": 1.69,
       "currency": "USD",
       "as_of": "2026-12-17"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 43.09,
+      "price": 43.305,
       "prev_close": 41.381,
-      "change_pct": 4.13,
+      "change_pct": 4.65,
       "currency": "USD",
       "as_of": "2026-12-17"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.4225,
+      "price": 5.443,
       "prev_close": 5.2225,
-      "change_pct": 3.83,
+      "change_pct": 4.22,
       "currency": "USD",
       "as_of": "2026-12-17"
     },
