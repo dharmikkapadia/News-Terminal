@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-18T10:31:39+05:30",
+  "captured_at": "2026-12-18T11:02:01+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,11 +11,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 89.66,
-      "prev_close": 86.18,
-      "change_pct": 4.04,
+      "price": 87.25,
+      "prev_close": 89.66,
+      "change_pct": -2.69,
       "currency": "USD",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "key": "gold",
@@ -25,11 +25,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3734.6001,
-      "prev_close": 3638.8,
-      "change_pct": 2.63,
+      "price": 3695.7,
+      "prev_close": 3734.6001,
+      "change_pct": -1.04,
       "currency": "USD",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "key": "silver",
@@ -39,11 +39,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 43.322,
-      "prev_close": 41.381,
-      "change_pct": 4.69,
+      "price": 42.965,
+      "prev_close": 43.322,
+      "change_pct": -0.82,
       "currency": "USD",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "key": "copper",
@@ -53,11 +53,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.4115,
-      "prev_close": 5.2225,
-      "change_pct": 3.62,
+      "price": 5.457,
+      "prev_close": 5.4115,
+      "change_pct": 0.84,
       "currency": "USD",
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     {
       "key": "aluminium",
