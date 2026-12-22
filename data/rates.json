@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-22T04:29:31+05:30",
+  "captured_at": "2026-12-22T20:58:56+05:30",
   "source": "https://www.rbi.org.in/",
   "policy_rates": {
     "repo_rate": 6.0,
@@ -13,14 +13,14 @@
     "slr": 18.0
   },
   "exchange_rates": {
-    "as_of": "As at 1.00pm of December 21, 2026",
+    "as_of": "As at 1.00pm of December 22, 2026",
     "source": "FBIL",
     "inr_per_usd": 92.78,
-    "inr_per_gbp": 118.7084,
-    "inr_per_eur": 99.3651,
-    "inr_per_100_jpy": 57.05,
-    "inr_per_aed": 25.1444,
-    "inr_per_10000_idr": 50.1538,
+    "inr_per_gbp": 118.7274,
+    "inr_per_eur": 99.372,
+    "inr_per_100_jpy": 57.33,
+    "inr_per_aed": 25.2249,
+    "inr_per_10000_idr": 50.2424,
     "fx_te": {
       "inr_per_usd": {
         "label": "USD/INR",
@@ -33,7 +33,7 @@
       "inr_per_eur": {
         "label": "EUR/INR",
         "prev_close": 98.379,
-        "change_pct": 1.0,
+        "change_pct": 1.01,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-22",
         "source": "Yahoo Finance · EURINR=X"
@@ -41,13 +41,13 @@
       "inr_per_gbp": {
         "label": "GBP/INR",
         "prev_close": 117.9256,
-        "change_pct": 0.66,
+        "change_pct": 0.68,
         "chart_url": "https://tradingeconomics.com/currencies?quote=inr",
         "as_of": "2026-12-22",
         "source": "Yahoo Finance · GBPINR=X"
       }
     },
-    "fx_te_captured_at": "2026-12-22T20:31:43+05:30"
+    "fx_te_captured_at": "2026-12-22T20:58:57+05:30"
   },
   "lending_deposit_rates": {
     "base_rate": [
@@ -68,30 +68,30 @@
     "money_market": {
       "call_rate": [
         4.8,
-        6.3
+        6.2
       ],
-      "as_on": "as on  December 20, 2026"
+      "as_on": "as on December 21, 2026"
     },
     "gsec_yields": [
       {
         "security": "6.20% GS 2029",
-        "yield": 6.8433
+        "yield": 6.869
       },
       {
         "security": "6.53% GS 2031",
-        "yield": 7.1184
+        "yield": 7.1428
       },
       {
         "security": "6.94% GS 2036",
-        "yield": 7.2289
+        "yield": 7.2566
       },
       {
         "security": "7.06% GS 2041",
-        "yield": 7.3919
+        "yield": 7.4123
       },
       {
         "security": "7.63% GS 2056",
-        "yield": 7.6724
+        "yield": 7.7074
       }
     ],
     "tbill_yields": {
@@ -99,11 +99,11 @@
       "182_day": 6.64,
       "364_day": 6.73
     },
-    "gsec_tbill_as_on": "as on  December 18, 2026",
+    "gsec_tbill_as_on": "as on December 21, 2026",
     "capital_market": {
-      "sensex": 83654.4,
-      "nifty_50": 25728.55,
-      "as_on": "as on  December 18, 2026"
+      "sensex": 83277.82,
+      "nifty_50": 25562.55,
+      "as_on": "as on December 21, 2026"
     },
     "bonds": {
       "source": "investing.com",
