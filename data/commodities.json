@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-23T14:10:00+05:30",
+  "captured_at": "2026-12-23T14:31:46+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 89.74,
+      "price": 89.19,
       "prev_close": 93.9,
-      "change_pct": -4.43,
+      "change_pct": -5.02,
       "currency": "USD",
       "as_of": "2026-12-23"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3619.7,
+      "price": 3622.8,
       "prev_close": 3607.3,
-      "change_pct": 0.34,
+      "change_pct": 0.43,
       "currency": "USD",
       "as_of": "2026-12-23"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 41.44,
+      "price": 41.515,
       "prev_close": 40.977,
-      "change_pct": 1.13,
+      "change_pct": 1.31,
       "currency": "USD",
       "as_of": "2026-12-23"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.459,
+      "price": 5.456,
       "prev_close": 5.3885,
-      "change_pct": 1.31,
+      "change_pct": 1.25,
       "currency": "USD",
       "as_of": "2026-12-23"
     },
@@ -96,9 +96,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/steel",
       "source": "Yahoo Finance · HRC=F",
-      "price": 1491.0,
+      "price": 1418.0,
       "prev_close": 1414.0,
-      "change_pct": 5.45,
+      "change_pct": 0.28,
       "currency": "USD",
       "as_of": "2026-12-23"
     },
