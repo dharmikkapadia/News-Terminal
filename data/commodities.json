@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-28T16:31:53+05:30",
+  "captured_at": "2026-12-28T17:01:40+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 88.72,
+      "price": 88.58,
       "prev_close": 90.8,
-      "change_pct": -2.29,
+      "change_pct": -2.44,
       "currency": "USD",
       "as_of": "2026-12-28"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3611.7,
+      "price": 3612.3999,
       "prev_close": 3646.7,
-      "change_pct": -0.96,
+      "change_pct": -0.94,
       "currency": "USD",
       "as_of": "2026-12-28"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 41.91,
+      "price": 42.015,
       "prev_close": 42.424,
-      "change_pct": -1.21,
+      "change_pct": -0.96,
       "currency": "USD",
       "as_of": "2026-12-28"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.4745,
+      "price": 5.481,
       "prev_close": 5.455,
-      "change_pct": 0.36,
+      "change_pct": 0.48,
       "currency": "USD",
       "as_of": "2026-12-28"
     },
@@ -67,11 +67,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/aluminum",
       "source": "Yahoo Finance · ALI=F",
-      "price": 2735.5,
-      "prev_close": 2756.25,
-      "change_pct": -0.75,
+      "price": 2564.75,
+      "prev_close": 2735.5,
+      "change_pct": -6.24,
       "currency": "USD",
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     {
       "key": "zinc",
