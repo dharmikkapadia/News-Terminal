@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-29T17:01:38+05:30",
+  "captured_at": "2026-12-29T17:31:41+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 88.43,
+      "price": 88.46,
       "prev_close": 90.15,
-      "change_pct": -1.91,
+      "change_pct": -1.87,
       "currency": "USD",
       "as_of": "2026-12-29"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3602.3999,
+      "price": 3604.6001,
       "prev_close": 3603.1001,
-      "change_pct": -0.02,
+      "change_pct": 0.04,
       "currency": "USD",
       "as_of": "2026-12-29"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 42.535,
+      "price": 42.76,
       "prev_close": 41.553,
-      "change_pct": 2.36,
+      "change_pct": 2.9,
       "currency": "USD",
       "as_of": "2026-12-29"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.4935,
+      "price": 5.4945,
       "prev_close": 5.395,
-      "change_pct": 1.83,
+      "change_pct": 1.84,
       "currency": "USD",
       "as_of": "2026-12-29"
     },
@@ -124,9 +124,9 @@
       "cadence": "daily",
       "chart_url": "https://www.investing.com/commodities/london-coffee",
       "source": "investing.com · london-coffee",
-      "price": 2872.0,
+      "price": 2878.0,
       "prev_close": 2860.0,
-      "change_pct": 0.42,
+      "change_pct": 0.63,
       "currency": "USD",
       "as_of": "2026-12-29"
     },
