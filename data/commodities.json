@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-30T10:32:07+05:30",
+  "captured_at": "2026-12-30T11:01:53+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,11 +11,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 89.37,
-      "prev_close": 90.15,
-      "change_pct": -0.87,
+      "price": 86.55,
+      "prev_close": 89.37,
+      "change_pct": -3.16,
       "currency": "USD",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "key": "gold",
@@ -25,11 +25,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3564.2,
-      "prev_close": 3603.1001,
-      "change_pct": -1.08,
+      "price": 3574.8999,
+      "prev_close": 3564.2,
+      "change_pct": 0.3,
       "currency": "USD",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "key": "silver",
@@ -39,11 +39,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 41.133,
-      "prev_close": 41.553,
-      "change_pct": -1.01,
+      "price": 41.665,
+      "prev_close": 41.133,
+      "change_pct": 1.29,
       "currency": "USD",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "key": "copper",
@@ -53,11 +53,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.378,
-      "prev_close": 5.395,
-      "change_pct": -0.32,
+      "price": 5.4735,
+      "prev_close": 5.378,
+      "change_pct": 1.78,
       "currency": "USD",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "key": "aluminium",
@@ -67,11 +67,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/aluminum",
       "source": "Yahoo Finance · ALI=F",
-      "price": 2670.0,
-      "prev_close": 2655.75,
-      "change_pct": 0.54,
+      "price": 2578.25,
+      "prev_close": 2670.0,
+      "change_pct": -3.44,
       "currency": "USD",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "key": "zinc",
