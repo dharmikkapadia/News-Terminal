@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-31T07:31:50+05:30",
+  "captured_at": "2026-12-31T07:53:13+05:30",
   "source": "Trading Economics (primary) + Yahoo Finance (fallback) + investing.com (coffee)",
   "chart_links": "Trading Economics (tradingeconomics.com/commodity/…); coffee: investing.com",
   "commodities": [
@@ -11,9 +11,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
       "source": "Yahoo Finance · BZ=F",
-      "price": 85.87,
-      "prev_close": 89.37,
-      "change_pct": -3.92,
+      "price": 86.5,
+      "prev_close": 87.03,
+      "change_pct": -0.61,
       "currency": "USD",
       "as_of": "2026-12-31"
     },
@@ -25,9 +25,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/gold",
       "source": "Yahoo Finance · GC=F",
-      "price": 3521.6001,
-      "prev_close": 3564.2,
-      "change_pct": -1.2,
+      "price": 3541.7,
+      "prev_close": 3533.6001,
+      "change_pct": 0.23,
       "currency": "USD",
       "as_of": "2026-12-31"
     },
@@ -39,9 +39,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/silver",
       "source": "Yahoo Finance · SI=F",
-      "price": 40.34,
-      "prev_close": 41.133,
-      "change_pct": -1.93,
+      "price": 40.66,
+      "prev_close": 40.274,
+      "change_pct": 0.96,
       "currency": "USD",
       "as_of": "2026-12-31"
     },
@@ -53,9 +53,9 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/copper",
       "source": "Yahoo Finance · HG=F",
-      "price": 5.488,
-      "prev_close": 5.378,
-      "change_pct": 2.05,
+      "price": 5.527,
+      "prev_close": 5.4325,
+      "change_pct": 1.74,
       "currency": "USD",
       "as_of": "2026-12-31"
     },
@@ -110,11 +110,11 @@
       "cadence": "daily",
       "chart_url": "https://tradingeconomics.com/commodity/iron-ore",
       "source": "Yahoo Finance · TIO=F",
-      "price": 88.5,
-      "prev_close": 88.7,
+      "price": 88.3,
+      "prev_close": 88.5,
       "change_pct": -0.23,
       "currency": "USD",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     {
       "key": "coffee",
